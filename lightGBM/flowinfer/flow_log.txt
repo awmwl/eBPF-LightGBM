@@ -1,0 +1,1003 @@
+XDP program attached on ens33 (ifindex: 2)
+Listening for flow events. Press Ctrl+C to exit.
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 2679565
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 58088
+  Fwd_IAT_Min(ns)            : 227
+  Num Packets                : 1815
+  Last Packet Time           : 188257215560
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 218
+  Num Packets                : 2720
+  Last Packet Time           : 188257216095
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3751309
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 81256
+  Fwd_IAT_Min(ns)            : 230
+  Num Packets                : 2539
+  Last Packet Time           : 188257216540
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4153229
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 89960
+  Fwd_IAT_Min(ns)            : 222
+  Num Packets                : 2811
+  Last Packet Time           : 188257278665
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4555117
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 98632
+  Fwd_IAT_Min(ns)            : 218
+  Num Packets                : 3082
+  Last Packet Time           : 188257279315
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3483373
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 75464
+  Fwd_IAT_Min(ns)            : 227
+  Num Packets                : 2358
+  Last Packet Time           : 188257279688
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5626861
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 121800
+  Fwd_IAT_Min(ns)            : 217
+  Num Packets                : 3806
+  Last Packet Time           : 188257280129
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5894797
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 127592
+  Fwd_IAT_Min(ns)            : 217
+  Num Packets                : 3987
+  Last Packet Time           : 188257280856
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3483405
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 75496
+  Fwd_IAT_Min(ns)            : 234
+  Num Packets                : 2359
+  Last Packet Time           : 188257336217
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4823053
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 104424
+  Fwd_IAT_Min(ns)            : 222
+  Num Packets                : 3263
+  Last Packet Time           : 188257336940
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4421165
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 95752
+  Fwd_IAT_Min(ns)            : 220
+  Num Packets                : 2992
+  Last Packet Time           : 188257337280
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3751341
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 81288
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 2540
+  Last Packet Time           : 188257338061
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 2813549
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 61000
+  Fwd_IAT_Min(ns)            : 235
+  Num Packets                : 1906
+  Last Packet Time           : 188257340131
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4823053
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 104424
+  Fwd_IAT_Min(ns)            : 218
+  Num Packets                : 3263
+  Last Packet Time           : 188257416230
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4689101
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 101544
+  Fwd_IAT_Min(ns)            : 224
+  Num Packets                : 3173
+  Last Packet Time           : 188257416887
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4689101
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 101544
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 3173
+  Last Packet Time           : 188257417303
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019309
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87112
+  Fwd_IAT_Min(ns)            : 226
+  Num Packets                : 2722
+  Last Packet Time           : 188257417714
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4421197
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 95784
+  Fwd_IAT_Min(ns)            : 228
+  Num Packets                : 2993
+  Last Packet Time           : 188257418148
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4287181
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 92840
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 2901
+  Last Packet Time           : 188257418823
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4555117
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 98632
+  Fwd_IAT_Min(ns)            : 213
+  Num Packets                : 3082
+  Last Packet Time           : 188257439274
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4421165
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 95752
+  Fwd_IAT_Min(ns)            : 228
+  Num Packets                : 2992
+  Last Packet Time           : 188257439817
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4555117
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 98632
+  Fwd_IAT_Min(ns)            : 218
+  Num Packets                : 3082
+  Last Packet Time           : 188257509435
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4287181
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 92840
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 2901
+  Last Packet Time           : 188257510100
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3751341
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 81288
+  Fwd_IAT_Min(ns)            : 228
+  Num Packets                : 2540
+  Last Packet Time           : 188257511670
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3751309
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 81256
+  Fwd_IAT_Min(ns)            : 222
+  Num Packets                : 2539
+  Last Packet Time           : 188257512002
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3215437
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 69672
+  Fwd_IAT_Min(ns)            : 233
+  Num Packets                : 2177
+  Last Packet Time           : 188257583671
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 221
+  Num Packets                : 2720
+  Last Packet Time           : 188257584696
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5760845
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 124712
+  Fwd_IAT_Min(ns)            : 228
+  Num Packets                : 3897
+  Last Packet Time           : 188257585392
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4689133
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 101576
+  Fwd_IAT_Min(ns)            : 220
+  Num Packets                : 3174
+  Last Packet Time           : 188257588525
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3349421
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 72584
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 2268
+  Last Packet Time           : 188257638360
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3751309
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 81256
+  Fwd_IAT_Min(ns)            : 234
+  Num Packets                : 2539
+  Last Packet Time           : 188257639152
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3617357
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 78376
+  Fwd_IAT_Min(ns)            : 217
+  Num Packets                : 2449
+  Last Packet Time           : 188257639682
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5492909
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 118920
+  Fwd_IAT_Min(ns)            : 227
+  Num Packets                : 3716
+  Last Packet Time           : 188257640267
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 217
+  Num Packets                : 2720
+  Last Packet Time           : 188257689046
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5626861
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 121800
+  Fwd_IAT_Min(ns)            : 216
+  Num Packets                : 3806
+  Last Packet Time           : 188257689430
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4421165
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 95752
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 2992
+  Last Packet Time           : 188257739485
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4153229
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 89960
+  Fwd_IAT_Min(ns)            : 228
+  Num Packets                : 2811
+  Last Packet Time           : 188257740016
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5626893
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 121832
+  Fwd_IAT_Min(ns)            : 216
+  Num Packets                : 3807
+  Last Packet Time           : 188257740692
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3751341
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 81288
+  Fwd_IAT_Min(ns)            : 229
+  Num Packets                : 2540
+  Last Packet Time           : 188257741111
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4957037
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 107336
+  Fwd_IAT_Min(ns)            : 221
+  Num Packets                : 3354
+  Last Packet Time           : 188257794926
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3349389
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 72552
+  Fwd_IAT_Min(ns)            : 227
+  Num Packets                : 2267
+  Last Packet Time           : 188257795567
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4555149
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 98664
+  Fwd_IAT_Min(ns)            : 222
+  Num Packets                : 3083
+  Last Packet Time           : 188257796307
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4287181
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 92840
+  Fwd_IAT_Min(ns)            : 219
+  Num Packets                : 2901
+  Last Packet Time           : 188257796723
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3483373
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 75464
+  Fwd_IAT_Min(ns)            : 226
+  Num Packets                : 2358
+  Last Packet Time           : 188257797204
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5358925
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 116008
+  Fwd_IAT_Min(ns)            : 222
+  Num Packets                : 3625
+  Last Packet Time           : 188257850667
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4153229
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 89960
+  Fwd_IAT_Min(ns)            : 224
+  Num Packets                : 2811
+  Last Packet Time           : 188257851356
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 222
+  Num Packets                : 2720
+  Last Packet Time           : 188257851920
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4823085
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 104456
+  Fwd_IAT_Min(ns)            : 224
+  Num Packets                : 3264
+  Last Packet Time           : 188257852549
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 2679565
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 58088
+  Fwd_IAT_Min(ns)            : 232
+  Num Packets                : 1815
+  Last Packet Time           : 188257853215
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 219
+  Num Packets                : 2720
+  Last Packet Time           : 188257855334
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3617357
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 78376
+  Fwd_IAT_Min(ns)            : 220
+  Num Packets                : 2449
+  Last Packet Time           : 188257855890
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4957037
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 107336
+  Fwd_IAT_Min(ns)            : 221
+  Num Packets                : 3354
+  Last Packet Time           : 188257856326
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 224
+  Num Packets                : 2720
+  Last Packet Time           : 188257876582
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5091053
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 110280
+  Fwd_IAT_Min(ns)            : 216
+  Num Packets                : 3446
+  Last Packet Time           : 188257876962
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 217
+  Num Packets                : 2720
+  Last Packet Time           : 188257877358
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5626861
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 121800
+  Fwd_IAT_Min(ns)            : 220
+  Num Packets                : 3806
+  Last Packet Time           : 188257877994
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4957037
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 107336
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 3354
+  Last Packet Time           : 188257878330
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 2720
+  Last Packet Time           : 188257878750
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4153229
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 89960
+  Fwd_IAT_Min(ns)            : 220
+  Num Packets                : 2811
+  Last Packet Time           : 188257879086
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3617357
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 78376
+  Fwd_IAT_Min(ns)            : 227
+  Num Packets                : 2449
+  Last Packet Time           : 188257879416
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4287181
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 92840
+  Fwd_IAT_Min(ns)            : 218
+  Num Packets                : 2901
+  Last Packet Time           : 188257900301
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4421197
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 95784
+  Fwd_IAT_Min(ns)            : 220
+  Num Packets                : 2993
+  Last Packet Time           : 188257900712
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3483373
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 75464
+  Fwd_IAT_Min(ns)            : 227
+  Num Packets                : 2358
+  Last Packet Time           : 188257901209
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3215437
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 69672
+  Fwd_IAT_Min(ns)            : 221
+  Num Packets                : 2177
+  Last Packet Time           : 188257901569
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3751309
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 81256
+  Fwd_IAT_Min(ns)            : 222
+  Num Packets                : 2539
+  Last Packet Time           : 188257901914
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4287181
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 92840
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 2901
+  Last Packet Time           : 188257902875
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 2947501
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 63880
+  Fwd_IAT_Min(ns)            : 226
+  Num Packets                : 1996
+  Last Packet Time           : 188257903238
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3081453
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 66760
+  Fwd_IAT_Min(ns)            : 228
+  Num Packets                : 2086
+  Last Packet Time           : 188257903627
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3349389
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 72552
+  Fwd_IAT_Min(ns)            : 229
+  Num Packets                : 2267
+  Last Packet Time           : 188257918723
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 2679565
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 58088
+  Fwd_IAT_Min(ns)            : 226
+  Num Packets                : 1815
+  Last Packet Time           : 188257919080
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4957037
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 107336
+  Fwd_IAT_Min(ns)            : 224
+  Num Packets                : 3354
+  Last Packet Time           : 188257919671
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4689101
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 101544
+  Fwd_IAT_Min(ns)            : 222
+  Num Packets                : 3173
+  Last Packet Time           : 188257920548
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4555117
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 98632
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 3082
+  Last Packet Time           : 188257921181
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4421165
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 95752
+  Fwd_IAT_Min(ns)            : 216
+  Num Packets                : 2992
+  Last Packet Time           : 188257921723
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4153229
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 89960
+  Fwd_IAT_Min(ns)            : 221
+  Num Packets                : 2811
+  Last Packet Time           : 188257922159
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 223
+  Num Packets                : 2720
+  Last Packet Time           : 188257922617
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 2720
+  Last Packet Time           : 188257950562
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4689101
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 101544
+  Fwd_IAT_Min(ns)            : 227
+  Num Packets                : 3173
+  Last Packet Time           : 188257951015
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4421165
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 95752
+  Fwd_IAT_Min(ns)            : 220
+  Num Packets                : 2992
+  Last Packet Time           : 188260113075
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3483373
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 75464
+  Fwd_IAT_Min(ns)            : 223
+  Num Packets                : 2358
+  Last Packet Time           : 188260116317
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3751309
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 81256
+  Fwd_IAT_Min(ns)            : 225
+  Num Packets                : 2539
+  Last Packet Time           : 188260116798
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4287181
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 92840
+  Fwd_IAT_Min(ns)            : 221
+  Num Packets                : 2901
+  Last Packet Time           : 188260117218
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3617357
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 78376
+  Fwd_IAT_Min(ns)            : 220
+  Num Packets                : 2449
+  Last Packet Time           : 188260117974
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4421165
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 95752
+  Fwd_IAT_Min(ns)            : 217
+  Num Packets                : 2992
+  Last Packet Time           : 188260118709
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4287181
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 92840
+  Fwd_IAT_Min(ns)            : 220
+  Num Packets                : 2901
+  Last Packet Time           : 188260148371
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5358925
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 116008
+  Fwd_IAT_Min(ns)            : 215
+  Num Packets                : 3625
+  Last Packet Time           : 188260149377
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 2679565
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 58088
+  Fwd_IAT_Min(ns)            : 224
+  Num Packets                : 1815
+  Last Packet Time           : 188260149770
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5492909
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 118920
+  Fwd_IAT_Min(ns)            : 222
+  Num Packets                : 3716
+  Last Packet Time           : 188260150256
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3617357
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 78376
+  Fwd_IAT_Min(ns)            : 221
+  Num Packets                : 2449
+  Last Packet Time           : 188260150695
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4153229
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 89960
+  Fwd_IAT_Min(ns)            : 218
+  Num Packets                : 2811
+  Last Packet Time           : 188260151328
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4019245
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 87048
+  Fwd_IAT_Min(ns)            : 220
+  Num Packets                : 2720
+  Last Packet Time           : 188260151714
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 5358925
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 116008
+  Fwd_IAT_Min(ns)            : 223
+  Num Packets                : 3625
+  Last Packet Time           : 188260152169
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3751309
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 81256
+  Fwd_IAT_Min(ns)            : 227
+  Num Packets                : 2539
+  Last Packet Time           : 188260186519
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3215437
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 69672
+  Fwd_IAT_Min(ns)            : 218
+  Num Packets                : 2177
+  Last Packet Time           : 188260187111
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 3349389
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 72552
+  Fwd_IAT_Min(ns)            : 227
+  Num Packets                : 2267
+  Last Packet Time           : 188260187659
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4153229
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 89960
+  Fwd_IAT_Min(ns)            : 228
+  Num Packets                : 2811
+  Last Packet Time           : 188260188612
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4555117
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 98632
+  Fwd_IAT_Min(ns)            : 217
+  Num Packets                : 3082
+  Last Packet Time           : 188260189242
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 2813517
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 60968
+  Fwd_IAT_Min(ns)            : 236
+  Num Packets                : 1905
+  Last Packet Time           : 188260189752
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 4421165
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 95752
+  Fwd_IAT_Min(ns)            : 222
+  Num Packets                : 2992
+  Last Packet Time           : 188260190314
+  ---
+Flow feature received:
+  Destination_Port           : 20756
+  Fwd_Packet_Length_Max      : 1480
+  Total_Length_of_Fwd_Packets: 20854
+  Fwd_Packet_Length_Min      : 32
+  Fwd_Header_Length          : 1000
+  Fwd_IAT_Min(ns)            : 269
+  Num Packets                : 31
+  Last Packet Time           : 188272624463
+  ---
+Exiting program.
